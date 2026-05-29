@@ -1,0 +1,13 @@
+# Secrets - JANGAN PERNAH di-upload ke GitHub
+.streamlit/secrets.toml
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Virtual environment
+venv/
+env/
